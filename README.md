@@ -37,22 +37,22 @@ Total: **2,348** lines of code across **35** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 12,345 · **Forks**: 971 · **Open issues**: 391 · **Contributors**: 47
+- **Stars**: 12,344 · **Forks**: 972 · **Open issues**: 391 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 107 · **Open PRs**: 35 · **Closed issues**: 303 · **Open issues**: 88 · **Commits**: 130
+- **Releases**: 31 · **Merged PRs**: 107 · **Open PRs**: 36 · **Closed issues**: 303 · **Open issues**: 88 · **Commits**: 130
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 4 | 0 | 2 | 0 |
-| last180d | 2026-06-15 | 0 | 2 | 12 | 3 | 5 | 5 |
-| 360d | 2025-12-17 | 2 | 8 | 15 | 10 | 11 | 12 |
-| last720d | 2024-12-22 | 3 | 17 | 27 | 31 | 28 | 23 |
+| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 5 | 0 | 1 | 0 |
+| 90d | 2026-09-14 | 0 | 0 | 5 | 0 | 2 | 0 |
+| last180d | 2026-06-16 | 0 | 2 | 13 | 3 | 5 | 5 |
+| 360d | 2025-12-18 | 2 | 8 | 16 | 10 | 11 | 12 |
+| last720d | 2024-12-23 | 3 | 17 | 28 | 31 | 28 | 23 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for shell_gpt lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:53:35Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:48:10Z._
